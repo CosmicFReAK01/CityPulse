@@ -1,7 +1,10 @@
 node_modules/
-*.DS_Store
 .DS_Store
 package-lock.json
 *.bat
-*.log
 
+# Large media files (too big for GitHub without LFS)
+UI/india.mp4
+UI/video1.mp4
+UI/MAP.jpg
+UI/PrintScreen.png
